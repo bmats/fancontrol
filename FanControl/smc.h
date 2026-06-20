@@ -46,7 +46,7 @@ public:
     /// \param key The SPM key for the sensor.
     /// \return The temperature, in celsius.
     ///
-    double getTemperature(char key[]);
+    double getTemperature(const char key[]);
 
     ///
     /// \brief Gets the number of fans.
@@ -59,7 +59,7 @@ public:
     /// \param key The SMC key for the fan, either SMC_KEY_LEFT_FAN_RPM or SMC_KEY_RIGHT_FAN_RPM.
     /// \return The fan RPM.
     ///
-    int getFanRPM(char key[]);
+    int getFanRPM(const char key[]);
 
     ///
     /// \brief Sets the RPM of a fan.
@@ -67,7 +67,7 @@ public:
     /// \param rpm The RPM.
     /// \return FAN_ERROR on error, otherwise 0.
     ///
-    int setFanRPM(char key[], int rpm);
+    int setFanRPM(const char key[], int rpm);
 
 private:
     Smc();

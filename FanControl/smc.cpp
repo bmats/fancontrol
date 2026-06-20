@@ -127,7 +127,7 @@ bool Smc::writeKeyS(const char* key, const short* buffer, int len) {
     return ret;
 }
 
-double Smc::getTemperature(char key[]) {
+double Smc::getTemperature(const char key[]) {
     unsigned char temp[2];
 
     int i;
@@ -155,7 +155,7 @@ int Smc::getFanCount() {
     return (ret == 0) ? 0 : buffer[0];
 }
 
-int Smc::getFanRPM(char key[]) {
+int Smc::getFanRPM(const char key[]) {
     short rpm[2];
 
     int i;
@@ -172,7 +172,7 @@ int Smc::getFanRPM(char key[]) {
     return (rpm[0] * 0xFF + rpm[1]) / 4;
 }
 
-int Smc::setFanRPM(char key[], int rpm) {
+int Smc::setFanRPM(const char key[], int rpm) {
     short speed[2];
 
     rpm = rpm * 4;

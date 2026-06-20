@@ -59,7 +59,7 @@ static bool calibrated = false;
 // Whether the valid extended sensors have been determined
 static bool filteredExtended = false;
 
-static char *cpuKey;
+static const char *cpuKey;
 static bool gpuUseNvidia = true;
 
 TemperatureUpdate TemperatureReader::getTemps(bool extended) {

@@ -18,6 +18,7 @@
 #include "fanspeedwidget.h"
 #include "debug.h"
 #include <QPainter>
+#include <QPainterPath>
 #include <QPointF>
 
 #define MIN_RPM 1200

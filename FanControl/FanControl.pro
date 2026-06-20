@@ -51,7 +51,7 @@ RESOURCES += \
     application.qrc
 
 LIBS += \
-    -L$$PWD/lib/ -lnvapi
+    -L$$PWD/lib -lnvapi
 
 PRE_TARGETDEPS += \
     $$PWD/lib/nvapi.lib
